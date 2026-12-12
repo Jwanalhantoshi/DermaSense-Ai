@@ -1,4 +1,4 @@
-# DermaSense-Ai
+
 # DermaSense AI
 
 **AI-Powered Skin Analysis and Personalized Skincare Planning**
